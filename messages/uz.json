@@ -1,0 +1,158 @@
+{
+  "meta": {
+    "home": { "title": "Vertex AI UZ — AI asosidagi marketing agentligi", "description": "Premium AI marketing: AI kontent, target reklama, saytlar va avtomatlashtirish — biznesingizni o'stiradi." },
+    "about": { "title": "Biz haqimizda — Vertex AI UZ", "description": "O'zbekistondagi AI-first marketing agentligi: hikoya, missiya va jamoa." },
+    "services": { "title": "Xizmatlar — Vertex AI UZ", "description": "AI kontent, target reklama, veb-dizayn, SMM, SEO, avtomatlashtirish va boshqalar." },
+    "cases": { "title": "Keyslar — Vertex AI UZ", "description": "Haqiqiy loyihalar, haqiqiy raqamlar — AI marketing bizneslarni qanday o'stiradi." },
+    "pricing": { "title": "Narxlar — Vertex AI UZ", "description": "O'sayotgan bizneslar uchun ochiq va aniq oylik tariflar." },
+    "contact": { "title": "Aloqa — Vertex AI UZ", "description": "Loyihangiz haqida yozing — bepul strategik qo'ng'iroq oling." },
+    "book": { "title": "Qo'ng'iroq band qilish — Vertex AI UZ", "description": "Vertex AI UZ bilan bepul strategik sessiya band qiling." }
+  },
+  "nav": { "home": "Bosh sahifa", "about": "Biz haqimizda", "services": "Xizmatlar", "cases": "Keyslar", "pricing": "Narxlar", "contact": "Aloqa", "book": "Qo'ng'iroq band qilish", "menu": "Menyu", "close": "Yopish" },
+  "hero": {
+    "badge": "AI asosidagi marketing agentligi · Toshkent",
+    "title1": "Chindan pul olib keladigan",
+    "title2": "marketing.",
+    "sub": "AI kontent, samarali reklama va yuqori konversiyali saytlar orqali biznesingizni o'stiramiz — layk emas, daromad bilan o'lchaymiz.",
+    "cta1": "Bepul strategik qo'ng'iroq",
+    "cta2": "Keyslarni ko'rish"
+  },
+  "trusted": { "label": "O'sayotgan brendlar bizga ishonadi" },
+  "services": {
+    "tag": "Nima qilamiz",
+    "title": "Bitta hamkor. To'liq o'sish tizimi.",
+    "sub": "Strategiya, kontent, reklama va texnologiya — bir joyda. AI-first yondashuv raqobatchilardan tezroq harakatlanish imkonini beradi.",
+    "more": "Batafsil",
+    "all": "Barcha xizmatlar"
+  },
+  "why": {
+    "tag": "Nega Vertex",
+    "title": "Boshqacha qurilgan. Natija bilan o'lchanadi.",
+    "cards": [
+      { "t": "Natijaga yo'naltirilgan", "d": "Har bir kampaniya daromad maqsadidan boshlanadi — kreativ vosita, manzil emas." },
+      { "t": "AI tezligi", "d": "An'anaviy agentliklar haftalab qiladigan ishni biz kunlarda, ancha arzonroq qilamiz." },
+      { "t": "Samaraga fokus", "d": "Tinimsiz test qilamiz: hook, kreativ, taklif — faqat raqam isbotlaganini kengaytiramiz." },
+      { "t": "Ochiq hisobot", "d": "Biz ko'rganini siz ham ko'rasiz: aniq dashboardlar, halol raqamlar, soxta ko'rsatkichlarsiz." }
+    ]
+  },
+  "stats": {
+    "views": "Organik ko'rishlar",
+    "videos": "Yaratilgan AI videolar",
+    "clients": "Mijozlar va loyihalar",
+    "response": "Birinchi variantgacha o'rtacha vaqt"
+  },
+  "cases": {
+    "tag": "Keyslar",
+    "title": "Va'da emas — isbot",
+    "sub": "AI-first marketing real bizneslarga nima berishini ko'ring.",
+    "challenge": "Muammo",
+    "solution": "Yechim",
+    "results": "Natijalar",
+    "all": "Barcha keyslar",
+    "before": "Avval",
+    "after": "Keyin"
+  },
+  "testimonials": { "tag": "Fikrlar", "title": "Mijozlar nima deydi" },
+  "process": {
+    "tag": "Qanday ishlaymiz",
+    "title": "Strategik qo'ng'iroqdan — o'sishgacha",
+    "steps": [
+      { "t": "Tanishuv", "d": "Bepul strategik qo'ng'iroqda biznesingiz, bozor va raqamlarni o'rganamiz." },
+      { "t": "Strategiya", "d": "Aniq o'sish rejasi: auditoriya, taklif, kanallar, kontent va byudjet." },
+      { "t": "Ijro", "d": "AI yordamida ishlab chiqarish va kampaniya starti — tez, brendga mos, to'xtovsiz." },
+      { "t": "Optimizatsiya", "d": "Haftalik test va yaxshilash. G'oliblar kengayadi, mag'lublar tez o'chiriladi." },
+      { "t": "Masshtab", "d": "Isbotlangan tizimlarga ko'proq byudjet, ko'proq kanal, ko'proq o'sish." }
+    ]
+  },
+  "faq": { "tag": "Savol-javob", "title": "Ko'p so'raladigan savollar" },
+  "finalCta": {
+    "title": "Biznesingizni o'stirishga tayyormisiz?",
+    "sub": "Strategik qo'ng'iroq — bepul. Reja o'zingizda qoladi — biz bilan ishlaysizmi, yo'qmi.",
+    "cta": "Bepul strategik sessiya band qiling"
+  },
+  "about": {
+    "tag": "Biz haqimizda",
+    "title": "Toshkentdan chiqqan AI-first agentlik",
+    "story": "Vertex AI UZ bitta kuzatuvdan boshlangan: AI marketing iqtisodiyotini o'zgartirdi. Ilgari studiya, jamoa va katta byudjet talab qilgan ish endi did, tizim va tezlik talab qiladi. Biz agentlikni aynan shu ustunlik atrofida qurdik — an'anaviy agentliklar yeta olmaydigan tezlikda premium kontent va kampaniyalar yaratamiz, o'lchanadigan o'sishni istagan bizneslar uchun.",
+    "mission": { "t": "Missiya", "d": "Jahon darajasidagi AI marketingni O'zbekiston va undan tashqaridagi bizneslar uchun ochiq qilish." },
+    "vision": { "t": "Maqsad", "d": "Markaziy Osiyoning yetakchi AI-first o'sish hamkori bo'lish — ambitsiyali brendlar birinchi bo'lib murojaat qiladigan jamoa." },
+    "values": {
+      "t": "Qadriyatlar",
+      "list": [
+        { "t": "Shov-shuv emas — halollik", "d": "Real raqamlar, real kutuvlar. Kam va'da berib, ko'p bajarishni afzal ko'ramiz." },
+        { "t": "Tezlik — hurmat", "d": "Tez variantlar, tez javoblar, tez yaxshilash. Vaqtingiz ham byudjet." },
+        { "t": "Har narsada mahorat", "d": "15 soniyalik reel'dan to'liq saytgacha — detallar brendni yaratadi." },
+        { "t": "Hisobot — natija", "d": "Biznesingizni siljitmasa, qanchalik chiroyli bo'lishi ahamiyatsiz." }
+      ]
+    },
+    "team": { "tag": "Jamoa", "title": "Jamoa bilan tanishing", "founderRole": "Asoschi va Kreativ direktor", "founderBio": "AI kinorejissyor va marketolog. Filmlari millionlab organik ko'rishga ega; O'zbekiston bo'ylab bizneslar uchun o'sish tizimlarini quradi." },
+    "timeline": {
+      "tag": "Yo'l",
+      "items": [
+        { "t": "Birinchi AI filmlar chiqdi", "d": "Ochiq o'rganish — AI videodagi ilk tajribalar." },
+        { "t": "Filmlar 1M+ organik ko'rishdan oshdi", "d": "AI-first kontent katta e'tiborni yuta olishining isboti." },
+        { "t": "Birinchi biznes mijozlar", "d": "AI video xizmatga aylandi; agentlik shakllandi." },
+        { "t": "Vertex AI UZ ishga tushdi", "d": "Ambitsiyali bizneslar uchun to'liq AI o'sish tizimi." }
+      ]
+    }
+  },
+  "servicesPage": {
+    "tag": "Xizmatlar",
+    "title": "To'liq o'sish tizimi",
+    "sub": "Quyidagi har bir xizmat AI bilan tezlashtirilgan — tezroq ishlab chiqarish, ko'proq test, yaxshiroq iqtisod. Bittasini tanlang yoki strategik qo'ng'iroqda to'g'ri kombinatsiyani aniqlaymiz.",
+    "benefits": "Nima olasiz",
+    "cta": "Shu xizmatni muhokama qilish"
+  },
+  "pricing": {
+    "tag": "Narxlar",
+    "title": "Oddiy tariflar. Jiddiy o'sish.",
+    "sub": "Oylik hamkorlik, yashirin shartlarsiz. Strategik qo'ng'iroqdan keyin individual hajm ham mumkin.",
+    "popular": "Eng ommabop",
+    "month": "/oyiga",
+    "from": "dan boshlab",
+    "cta": "Shu tarifdan boshlash",
+    "custom": "Individual hajm kerakmi? Qo'ng'iroq band qiling — birga tuzamiz.",
+    "note": "Narxlar boshlang'ich nuqta — yakuniy hajm strategik qo'ng'iroqda kelishiladi."
+  },
+  "contact": {
+    "tag": "Aloqa",
+    "title": "Loyihangiz haqida gapirib bering",
+    "sub": "Formani to'ldiring — bir ish kuni ichida javob beramiz. Gaplashish qulayroqmi? To'g'ridan-to'g'ri qo'ng'iroq band qiling.",
+    "form": {
+      "name": "Ismingiz",
+      "company": "Kompaniya",
+      "phone": "Telefon raqam",
+      "email": "Email",
+      "service": "Qiziqtirgan xizmat",
+      "servicePlaceholder": "Xizmatni tanlang",
+      "budget": "Oylik byudjet",
+      "budgetPlaceholder": "Oraliqni tanlang",
+      "message": "Loyihangiz haqida yozing",
+      "submit": "Xabar yuborish",
+      "sending": "Yuborilmoqda…",
+      "success": "Xabar yuborildi — bir ish kuni ichida javob beramiz.",
+      "error": "Xatolik yuz berdi. Qayta urinib ko'ring yoki Telegram orqali yozing.",
+      "required": "Bu maydon majburiy",
+      "invalidEmail": "To'g'ri email kiriting",
+      "invalidPhone": "To'g'ri telefon raqam kiriting"
+    },
+    "info": { "t": "Kontaktlar", "location": "Toshkent, O'zbekiston", "hours": "Du–Sha, 10:00–19:00" },
+    "bookInstead": "Yoki qo'ng'iroq band qiling"
+  },
+  "book": {
+    "tag": "Qo'ng'iroq band qilish",
+    "title": "Bepul strategik sessiyangiz",
+    "sub": "30 daqiqa. Hozirgi marketingingizni tahlil qilamiz, eng katta imkoniyatlarni belgilaymiz va sizga reja qoldiramiz — birga ishlaymizmi, yo'qmi.",
+    "points": ["Hozirgi funnel va kontentingiz tahlili", "Biznesingiz uchun 2–3 ta eng kuchli o'sish yo'li", "Mos kelsak — aniq taklif; bosimsiz"],
+    "cta": "Telegram orqali band qilish",
+    "or": "yoki aloqa formasini to'ldiring"
+  },
+  "footer": {
+    "blurb": "AI asosidagi marketing agentligi. Kontent, reklama, saytlar va avtomatlashtirish — o'sish bilan o'lchanadi.",
+    "nav": "Navigatsiya",
+    "servicesT": "Xizmatlar",
+    "contacts": "Kontaktlar",
+    "rights": "Barcha huquqlar himoyalangan."
+  },
+  "floating": { "book": "Qo'ng'iroq band qilish" }
+}

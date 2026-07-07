@@ -1,0 +1,158 @@
+{
+  "meta": {
+    "home": { "title": "Vertex AI UZ — AI-Powered Marketing Agency", "description": "Premium AI-powered digital marketing: AI content, paid ads, websites and automation that grow your business." },
+    "about": { "title": "About — Vertex AI UZ", "description": "The story, mission and team behind Uzbekistan's AI-first marketing agency." },
+    "services": { "title": "Services — Vertex AI UZ", "description": "AI content creation, performance ads, web design, SMM, SEO, automation and more." },
+    "cases": { "title": "Case Studies — Vertex AI UZ", "description": "Real projects, real numbers — how we grow businesses with AI-powered marketing." },
+    "pricing": { "title": "Pricing — Vertex AI UZ", "description": "Transparent monthly plans for growing businesses." },
+    "contact": { "title": "Contact — Vertex AI UZ", "description": "Tell us about your project — get a free strategy call." },
+    "book": { "title": "Book a Call — Vertex AI UZ", "description": "Book your free strategy session with Vertex AI UZ." }
+  },
+  "nav": { "home": "Home", "about": "About", "services": "Services", "cases": "Case Studies", "pricing": "Pricing", "contact": "Contact", "book": "Book a Call", "menu": "Menu", "close": "Close" },
+  "hero": {
+    "badge": "AI-powered marketing agency · Tashkent",
+    "title1": "Marketing that actually",
+    "title2": "makes you money.",
+    "sub": "We help businesses scale with AI-generated content, performance advertising and high-converting websites — measured in revenue, not likes.",
+    "cta1": "Book a free strategy call",
+    "cta2": "View case studies"
+  },
+  "trusted": { "label": "Trusted by growing brands" },
+  "services": {
+    "tag": "What we do",
+    "title": "One partner. Full growth stack.",
+    "sub": "Strategy, content, ads and technology under one roof — built AI-first so you move faster than competitors.",
+    "more": "Learn more",
+    "all": "See all services"
+  },
+  "why": {
+    "tag": "Why Vertex",
+    "title": "Built different. Measured in results.",
+    "cards": [
+      { "t": "Results-driven", "d": "Every campaign starts from a revenue goal — creative is the vehicle, not the destination." },
+      { "t": "AI-first speed", "d": "We produce in days what traditional agencies deliver in weeks, at a fraction of the cost." },
+      { "t": "Performance-focused", "d": "We test relentlessly: hooks, creatives, offers — and scale only what the data proves." },
+      { "t": "Transparent reporting", "d": "You see what we see: clear dashboards, honest numbers, no vanity metrics." }
+    ]
+  },
+  "stats": {
+    "views": "Organic views generated",
+    "videos": "AI videos produced",
+    "clients": "Clients & projects",
+    "response": "Avg. first-draft delivery"
+  },
+  "cases": {
+    "tag": "Case studies",
+    "title": "Proof over promises",
+    "sub": "A look at what AI-first marketing does for real businesses.",
+    "challenge": "Challenge",
+    "solution": "Solution",
+    "results": "Results",
+    "all": "View all case studies",
+    "before": "Before",
+    "after": "After"
+  },
+  "testimonials": { "tag": "Testimonials", "title": "What clients say" },
+  "process": {
+    "tag": "How we work",
+    "title": "From strategy call to scale",
+    "steps": [
+      { "t": "Discovery", "d": "We learn your business, market and numbers on a free strategy call." },
+      { "t": "Strategy", "d": "A clear growth plan: audience, offer, channels, content and budget." },
+      { "t": "Execution", "d": "AI-powered production and campaign launch — fast, on-brand, relentless." },
+      { "t": "Optimization", "d": "Weekly testing and iteration. Winners scale, losers die quickly." },
+      { "t": "Scale", "d": "Proven systems get more budget, more channels, more growth." }
+    ]
+  },
+  "faq": { "tag": "FAQ", "title": "Questions, answered" },
+  "finalCta": {
+    "title": "Ready to scale your business?",
+    "sub": "The strategy call is free. The plan you leave with is yours to keep — work with us or not.",
+    "cta": "Book your free strategy session"
+  },
+  "about": {
+    "tag": "About us",
+    "title": "An AI-first agency from Tashkent",
+    "story": "Vertex AI UZ started with one insight: AI changed the economics of marketing. What once required a studio, a crew and a big budget now requires taste, systems and speed. We built the agency around that advantage — producing premium content and campaigns at a pace traditional agencies can't match, for businesses that want growth they can measure.",
+    "mission": { "t": "Mission", "d": "Make world-class, AI-powered marketing accessible to businesses in Uzbekistan and beyond." },
+    "vision": { "t": "Vision", "d": "Become Central Asia's leading AI-first growth partner — the team ambitious brands call first." },
+    "values": {
+      "t": "Values",
+      "list": [
+        { "t": "Honesty over hype", "d": "Real numbers, real expectations. We'd rather under-promise and over-deliver." },
+        { "t": "Speed as respect", "d": "Fast drafts, fast replies, fast iterations. Your time is the budget too." },
+        { "t": "Craft in everything", "d": "From a 15-second reel to a full website — details are the brand." },
+        { "t": "Results are the report", "d": "If it doesn't move your business, it doesn't matter how pretty it is." }
+      ]
+    },
+    "team": { "tag": "Team", "title": "Meet the team", "founderRole": "Founder & Creative Director", "founderBio": "AI filmmaker and marketer. Films with millions of organic views; builds growth systems for businesses across Uzbekistan." },
+    "timeline": {
+      "tag": "The journey",
+      "items": [
+        { "t": "First AI films published", "d": "Learning in public — the first experiments in AI video." },
+        { "t": "Films pass 1M+ organic views", "d": "Proof that AI-first content can win attention at scale." },
+        { "t": "First business clients", "d": "AI video becomes a service; the agency takes shape." },
+        { "t": "Vertex AI UZ launches", "d": "A full AI-powered growth stack for ambitious businesses." }
+      ]
+    }
+  },
+  "servicesPage": {
+    "tag": "Services",
+    "title": "The full growth stack",
+    "sub": "Every service below is AI-accelerated — faster production, more testing, better economics. Pick one, or let the strategy call define the right mix.",
+    "benefits": "What you get",
+    "cta": "Discuss this service"
+  },
+  "pricing": {
+    "tag": "Pricing",
+    "title": "Simple plans. Serious growth.",
+    "sub": "Monthly partnerships, no lock-in surprises. Custom scopes available after a strategy call.",
+    "popular": "Most popular",
+    "month": "/month",
+    "from": "from",
+    "cta": "Start with this plan",
+    "custom": "Need a custom scope? Book a call and we'll build one.",
+    "note": "Prices are starting points — final scope is agreed after the strategy call."
+  },
+  "contact": {
+    "tag": "Contact",
+    "title": "Tell us about your project",
+    "sub": "Fill the form — we reply within one business day. Prefer to talk? Book a call directly.",
+    "form": {
+      "name": "Your name",
+      "company": "Company",
+      "phone": "Phone number",
+      "email": "Email",
+      "service": "Service you're interested in",
+      "servicePlaceholder": "Choose a service",
+      "budget": "Monthly budget",
+      "budgetPlaceholder": "Choose a range",
+      "message": "Tell us about your project",
+      "submit": "Send message",
+      "sending": "Sending…",
+      "success": "Message sent — we'll reply within one business day.",
+      "error": "Something went wrong. Please try again or write to us on Telegram.",
+      "required": "This field is required",
+      "invalidEmail": "Please enter a valid email",
+      "invalidPhone": "Please enter a valid phone number"
+    },
+    "info": { "t": "Contacts", "location": "Tashkent, Uzbekistan", "hours": "Mon–Sat, 10:00–19:00" },
+    "bookInstead": "Book a call instead"
+  },
+  "book": {
+    "tag": "Book a call",
+    "title": "Your free strategy session",
+    "sub": "30 minutes. We audit your current marketing, map the biggest opportunities, and leave you with a plan — whether we work together or not.",
+    "points": ["A teardown of your current funnel and content", "The 2–3 highest-leverage growth moves for your business", "A clear proposal if we're a fit — no pressure either way"],
+    "cta": "Book via Telegram",
+    "or": "or fill the contact form"
+  },
+  "footer": {
+    "blurb": "AI-powered marketing agency. Content, ads, websites and automation — measured in growth.",
+    "nav": "Navigation",
+    "servicesT": "Services",
+    "contacts": "Contacts",
+    "rights": "All rights reserved."
+  },
+  "floating": { "book": "Book a call" }
+}
